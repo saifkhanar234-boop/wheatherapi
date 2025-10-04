@@ -1,0 +1,189 @@
+%-------------------------
+% Resume in Latex
+% Based on: Jake Gutierrez template
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Commands
+\pdfgentounicode=1
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Neeraj Sharma} \\ \vspace{6pt}
+    \small \raisebox{-0.1\height}\faPhone\ +91 7889663150 ~~ 
+    \href{mailto:nm920066@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{nm920066@gmail.com}} ~ ~
+    \href{https://linkedin.com/in/neeraj92}{\raisebox{-0.2\height}\faLinkedin\ \underline{LinkedIn}}  ~ ~
+    \href{https://github.com/Neeraj920}{\raisebox{-0.2\height}\faGithub\ \underline{GitHub}}
+\end{center}
+
+
+%-----------ABOUT ME-----------
+\section{About Me}
+\small{
+Highly motivated and self-driven individual with strong \textbf{analytical} and \textbf{problem-solving} abilities. 
+Proficient in \textbf{Data Structures and Algorithms}, with a solid foundation in writing \textbf{efficient} and \textbf{optimized code}. 
+A dependable \textbf{team player} with a strong sense of \textbf{ownership} and \textbf{initiative}. 
+Passionate about \textbf{Machine Learning} and continuously striving to deepen my \textbf{technical expertise} 
+and contribute meaningfully in \textbf{collaborative engineering environments}.
+}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {National Institute of Technology, Srinagar}{Sept 2022 -- July 2026}
+      {Bachelor of Technology in Information Technology (CGPA: 7.944/10)}{Srinagar, Jammu \& Kashmir}
+  \resumeSubHeadingListEnd
+
+%------RELEVANT COURSEWORK-------
+\section{Relevant Coursework}
+\begin{tabularx}{\textwidth}{@{}l@{\hspace{1.5em}}X@{\hspace{1.5em}}l@{\hspace{1.5em}}X@{}}
+
+$\vcenter{\hbox{\tiny$\bullet$}}$ \small Data Structures \& Algorithms & 
+$\vcenter{\hbox{\tiny$\bullet$}}$ \small Object-Oriented Programming & 
+$\vcenter{\hbox{\tiny$\bullet$}}$ \small Machine Learning &
+$\vcenter{\hbox{\tiny$\bullet$}}$ \small Operating Systems &
+$\vcenter{\hbox{\tiny$\bullet$}}$ \small Database Management Systems &
+ 
+% $\vcenter{\hbox{\tiny$\bullet$}}$ \small Artificial Intelligence \\
+
+
+
+
+\end{tabularx}
+
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {Indian Institute of Technology, Guwahati}{Dec \textbf{2024} -- Feb \textbf{2025}}
+      {Digital Twin Development Intern}{Guwahati, Assam}
+      \resumeItemListStart
+        \resumeItem{Designed and implemented a \textbf{Blender}-based \textbf{digital twin} of a \textbf{lathe machine} using \textbf{Python scripting} and \textbf{physics-based modelling} for \textbf{real-time machining simulations}.}
+        \resumeItem{Developed a custom \textbf{Blender UI panel} with integrated \textbf{analytics} (\textbf{Matplotlib}, \textbf{NumPy}) to visualize \textbf{cutting force}, \textbf{power consumption}, \textbf{MRR}, and \textbf{vibration data} for \textbf{predictive maintenance} and \textbf{process optimization}.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+\section{{Projects}}
+\resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\underline{\textbf{Customer Segmentation using K-Means}} $|$ \emph{\textbf{Python}, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn.}}{
+      \href{https://github.com/Neeraj920/Customer-Segmentation}{\faGithub} \hspace{2pt} \textbf{2025}}
+  \resumeItemListStart
+    \resumeItem{Implemented customer segmentation using \textbf{K-Means Clustering} on the \textbf{Mall Customers dataset} to identify spending behavior patterns.}
+    \resumeItem{Built a preprocessing workflow with \textbf{data loading}, \textbf{feature selection} (Annual Income \& Spending Score), and exploratory analysis.}
+    \resumeItem{Applied the \textbf{Elbow Method} to determine optimal number of clusters and grouped customers accordingly.}
+    % \resumeItem{Visualized clusters with \textbf{Matplotlib} and \textbf{Seaborn} for intuitive interpretation of customer groups.}
+  \resumeItemListEnd
+
+
+    \resumeProjectHeading
+      {\underline{\textbf{Responsive Weather Forecast Web App}} $|$ \emph{\textbf{HTML}, \textbf{CSS}, \textbf{JavaScript}, OpenWeatherMap API}}{
+      \href{https://github.com/Neeraj920/weather-app}{\faGithub} \hspace{2pt} \textbf{2024}}
+      \resumeItemListStart
+        \resumeItem{Displays \textbf{real-time weather data} using \textbf{OpenWeatherMap API} with dynamic UI and responsive design.}
+        \resumeItem{Integrated \textbf{weather icons}, \textbf{temperature}, \textbf{humidity}, \textbf{wind speed}, and \textbf{location-based search}.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+
+
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C, C++, Java, HTML, CSS, Python, MySQL.} \\
+     \textbf{Developer Tools}{: VS Code, Jupyter Notebook, CodeBlocks.} \\
+     % \textbf{Backend Development:} {Spring Boot, REST API, Spring Data JPA.}
+     % \textbf{Concepts}{: Data Structures \& Algorithms, Operating Systems, OOP, Machine Learning, DBMS}
+    }}
+\end{itemize}
+
+\section{Achievements}
+\resumeItemListStart
+    \resumeItem{Solved \textbf{300+} problems on \textbf{LeetCode}.}
+    % \resumeItem{Participated in several \textbf{hackathons}.}
+\resumeItemListEnd
+
+
+%-----------LEADERSHIP & EXTRACURRICULAR-----------
+\section{Leadership \& Extracurricular Activities}
+\resumeItemListStart
+    \resumeItem{Member of Organizing Committee, Techvaganza 2023, NIT Srinagar.}
+    \resumeItem{House Captain, Jawahar Navodaya Vidyalaya, Samba.}
+    \resumeItem{Active participation in badminton, chess, and table tennis tournaments.}
+\resumeItemListEnd
+
+\end{document}
